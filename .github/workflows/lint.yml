@@ -15,6 +15,11 @@ jobs:
      # this step will automatically clone the code current branch into runner
      - name: Checkout/Clone the code
        uses: actions/checkout@v7
+     # this step will install python
+     - name: Set up Python
+       uses: actions/setup-python@v7
+       with:
+        python-version: '3.13'
      # this step install the linting tool
      - name: Install linter
        run: pip install ruff
